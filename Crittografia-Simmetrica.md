@@ -1,0 +1,3 @@
+Fino a pochi anni fa era l'unico metodo crittografico esistente, con cui si faceva uso di un'unica chiave sia per proteggere il messaggio che per renderlo nuovamente leggibile. 
+
+Il problema era condividere la chiave di cifratura con il destinatario del messaggio criptato senza che questa venisse scoperta. La ricerca sulla crittografia simmetrica ha negli anni prodotto sistemi crittografici di tutto rispetto (ultimo tra tutti il cifrario Rijndael, scelto per il nuovo standard Advanced Encryption Standard (AES) per essere utilizzato nel prossimo ventennio, sostituendo l'ormai datato Data Encryption Standard (DES) ).
