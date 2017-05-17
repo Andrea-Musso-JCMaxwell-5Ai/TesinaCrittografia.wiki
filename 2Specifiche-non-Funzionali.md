@@ -1,0 +1,1 @@
+La tesina sarà composta da circa 15 slide che dovranno durare non più di un minuto.Per creare la presentazione è stato utilizzato il software per le presentazioni di google.
